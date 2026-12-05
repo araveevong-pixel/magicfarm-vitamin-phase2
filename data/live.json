@@ -1,12 +1,12 @@
 {
  "campaign": "Magic Farm Vitamin 2026 — Phase 2",
- "updated": "2026-12-05T20:14+07:00",
+ "updated": "2026-12-05T20:44+07:00",
  "source": "https://docs.google.com/spreadsheets/d/1X4mdguJ7tF266c1SJOCS_wQPcXbGvnhC8vRVrNuc7MI",
  "kpi_from_sheet": {},
  "sheet_budget": {},
  "totals": {
-  "views": 9402049,
-  "likes": 12653,
+  "views": 9424149,
+  "likes": 12667,
   "comments": 188,
   "shares": 326,
   "saves": 553,
@@ -36,11 +36,11 @@
     "comments": 13,
     "shares": 28,
     "saves": 28,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "greygreenish",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEaIJNoEkVI8A3BALAibX8itshBYMk9cYPZBu~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=Qx8I1lTCqsii2lIEe0KH94Xxw5w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEaIJNoEkVI8A3BALAibX8itshBYMk9cYPZBu~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=2EOO9gCNp%2B9dzdl59jLvO9N8Wek%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@greygreenish/video/7703528390891932949",
    "duration": 37,
    "uploaded": "2026-11-02T18:04+07:00"
@@ -67,11 +67,11 @@
     "comments": 0,
     "shares": 8,
     "saves": 14,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "plwar_",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oohcBf9ICijqISsFQB1wiAVlIrItAbqEHAZl3a~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=F2fgdFWeq%2F4EEuOvaqfl8Qdrn6A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oohcBf9ICijqISsFQB1wiAVlIrItAbqEHAZl3a~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=Cvv2FABzVp4K10t2dTTZkYPVKEQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@plwar_/video/7702757432715496722?_r=1&_t=ZS-9B0i6xvbLsO",
    "duration": 34,
    "uploaded": "2026-10-31T16:13+07:00"
@@ -98,7 +98,7 @@
     "comments": 4,
     "shares": 25,
     "saves": 19,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "faiionicha_",
@@ -129,11 +129,11 @@
     "comments": 1,
     "shares": 22,
     "saves": 8,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "phriknit",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oknRBigbIyqCFdEjIB80iUiHofItWBfi7uAF0P~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=lo9AyNTcGBPQDv3M5NFEIKXFYmY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oknRBigbIyqCFdEjIB80iUiHofItWBfi7uAF0P~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=9GP3H2Lj69yAHxmWij1ZguvV%2Bgw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@phriknit/video/7709135683272576257?_r=1&_t=ZS-9BWUstKQVxh",
    "duration": 75,
    "uploaded": "2026-11-17T20:44+07:00"
@@ -155,16 +155,16 @@
    "budget": 4500,
    "shipped": false,
    "stats": {
-    "views": 309000,
+    "views": 310500,
     "likes": 476,
     "comments": 8,
     "shares": 11,
     "saves": 17,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "bamchompoonut",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocfqQgpgGVeoeF6NAIeuAoEIJLp4JrGRGYEGbV~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=yVsvOKb%2BtLy5EODEsrAiwmtv3Qg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocfqQgpgGVeoeF6NAIeuAoEIJLp4JrGRGYEGbV~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=7QkmjqrozNzibZuJGv9ILfda8Ug%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@bamchompoonut/video/7704239957602225460?_r=1&_t=ZS-9BARTLFQVM4",
    "duration": 42,
    "uploaded": "2026-11-04T16:05+07:00"
@@ -191,11 +191,11 @@
     "comments": 3,
     "shares": 9,
     "saves": 17,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "barrygift289",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYftRacRqIcNEGBjpB7FHjPEIvDBGUAYJgfrCD~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=jCz9NCSsPSnmH0z3HV0UIvF5dY0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYftRacRqIcNEGBjpB7FHjPEIvDBGUAYJgfrCD~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=%2B39F3vABZU0271SGEa2D2eZvF5A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@barrygift289/video/7704994988454726933?_r=1&_t=ZS-9BAxbjeZV8W",
    "duration": 46,
    "uploaded": "2026-11-06T16:55+07:00"
@@ -222,11 +222,11 @@
     "comments": 9,
     "shares": 4,
     "saves": 4,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "eyekhunnn",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4WqVIBzVAs1BRaggIFk5scDAffHCYbEBEBXlI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=ElQbN2T1Sb9d%2B4yb1n%2FNQ1Lst44%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4WqVIBzVAs1BRaggIFk5scDAffHCYbEBEBXlI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=8A6fxiPdwqQ%2FKsOXYNkKiiblb0U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@eyekhunnn/video/7702757880789126421?_r=1&_t=ZS-9B2nyHnfNdU",
    "duration": 48,
    "uploaded": "2026-10-31T16:14+07:00"
@@ -253,7 +253,7 @@
     "comments": 34,
     "shares": 36,
     "saves": 42,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "kiddee_mesuk",
@@ -284,7 +284,7 @@
     "comments": 10,
     "shares": 5,
     "saves": 10,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "fongfirst_",
@@ -315,7 +315,7 @@
     "comments": 3,
     "shares": 3,
     "saves": 18,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "parii_c91",
@@ -341,12 +341,12 @@
    "budget": 7500,
    "shipped": false,
    "stats": {
-    "views": 613500,
-    "likes": 1518,
+    "views": 613700,
+    "likes": 1519,
     "comments": 27,
     "shares": 13,
     "saves": 64,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "awllkkao",
@@ -377,7 +377,7 @@
     "comments": 2,
     "shares": 18,
     "saves": 33,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "a.aunaunnn",
@@ -408,11 +408,11 @@
     "comments": 2,
     "shares": 1,
     "saves": 4,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "pee02082545",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okq8DfLyI6cPB2jEI7KxABA4BRFpkcfVFgqDpE~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=5LBKJrn0I78QW91vNC0Gfv%2FLbnE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okq8DfLyI6cPB2jEI7KxABA4BRFpkcfVFgqDpE~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=LlHLJmJTKDdlUzDnCMc7DLPGMY4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@pee02082545/video/7706163149254282516?_r=1&_t=ZS-9BGJqdkUROw",
    "duration": 48,
    "uploaded": "2026-11-09T20:28+07:00"
@@ -439,7 +439,7 @@
     "comments": 4,
     "shares": 2,
     "saves": 5,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "teachergracebaby",
@@ -470,7 +470,7 @@
     "comments": 13,
     "shares": 16,
     "saves": 38,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "nannyz_z",
@@ -501,7 +501,7 @@
     "comments": 2,
     "shares": 2,
     "saves": 21,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "kandomaru.channel",
@@ -527,12 +527,12 @@
    "budget": 4500,
    "shipped": false,
    "stats": {
-    "views": 243300,
-    "likes": 171,
+    "views": 246600,
+    "likes": 174,
     "comments": 0,
     "shares": 5,
-    "saves": 9,
-    "updated": "2026-12-05T20:14+07:00",
+    "saves": 10,
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "supper_jeng",
@@ -558,12 +558,12 @@
    "budget": 5000,
    "shipped": false,
    "stats": {
-    "views": 316600,
-    "likes": 1479,
+    "views": 321000,
+    "likes": 1480,
     "comments": 8,
     "shares": 17,
     "saves": 31,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "jawkib",
@@ -594,11 +594,11 @@
     "comments": 0,
     "shares": 0,
     "saves": 13,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "jimmynatapat",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYzBOJqQxvhDmBBogBUvafEPFEARfD8wu8YtnQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=QIoBmfVpy5yUwVvZSalMO1zXdRw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYzBOJqQxvhDmBBogBUvafEPFEARfD8wu8YtnQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=BX%2Fika%2BFsXDxitYS5zg35EdpD20%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@jimmynatapat/video/7706119244794170631?_r=1&_t=ZS-9BG74M79ZyA",
    "duration": 55,
    "uploaded": "2026-11-09T17:38+07:00"
@@ -625,11 +625,11 @@
     "comments": 0,
     "shares": 1,
     "saves": 2,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "fb.sasiwimol_jamaree",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAVEgfYTlgtRDvpQC6sEAsBUGBCFQHerrnicpg~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=OZ0qNvFN2qEVU%2BmzawShev6Qt8c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAVEgfYTlgtRDvpQC6sEAsBUGBCFQHerrnicpg~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=mXSOgHP8eyJ7%2FItRF4cv8TSm2bs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@fb.sasiwimol_jamaree/video/7712850471274237192?_r=1&_t=ZS-9Bl05UYhpvp",
    "duration": 38,
    "uploaded": "2026-11-27T20:59+07:00"
@@ -656,7 +656,7 @@
     "comments": 2,
     "shares": 35,
     "saves": 14,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "chacha12050",
@@ -682,16 +682,16 @@
    "budget": 6000,
    "shipped": false,
    "stats": {
-    "views": 266300,
-    "likes": 407,
+    "views": 269300,
+    "likes": 409,
     "comments": 24,
     "shares": 11,
     "saves": 8,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "tanatporn_ploy",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocIuHWqI2CeQyAj5qOIAQFEDC4Dl9DBbefxQQo~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=ku3yROxJadliNQZiuqLAKWJS2ck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocIuHWqI2CeQyAj5qOIAQFEDC4Dl9DBbefxQQo~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=Ebl9iAoZ0Bq0BTpoZo1awoDnc88%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@tanatporn_ploy/video/7712380254760832264?_r=1&_t=ZS-9Bimcoyb2D2",
    "duration": 59,
    "uploaded": "2026-11-26T14:34+07:00"
@@ -713,16 +713,16 @@
    "budget": 9000,
    "shipped": false,
    "stats": {
-    "views": 308100,
-    "likes": 192,
+    "views": 310500,
+    "likes": 193,
     "comments": 0,
     "shares": 9,
     "saves": 17,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "artrobinhood",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQrH7BpQ1oABHOoFAziiwfBICgAI97XIIzPYuo~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=DiSAPgUO6xodgJ4vzSwF9ppuDio%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQrH7BpQ1oABHOoFAziiwfBICgAI97XIIzPYuo~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=Ccb%2Bn0b4%2FrJxCiJZM7yiwvYxDvM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@artrobinhood/video/7711604774424087826?_r=1&_t=ZS-9BfGq9OhX1z",
    "duration": 57,
    "uploaded": "2026-11-24T12:25+07:00"
@@ -744,12 +744,12 @@
    "budget": 9000,
    "shipped": false,
    "stats": {
-    "views": 323100,
+    "views": 326700,
     "likes": 429,
     "comments": 0,
     "shares": 0,
     "saves": 19,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "aonain04",
@@ -775,12 +775,12 @@
    "budget": 8000,
    "shipped": false,
    "stats": {
-    "views": 703300,
-    "likes": 553,
+    "views": 703500,
+    "likes": 557,
     "comments": 1,
     "shares": 8,
     "saves": 36,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "p_ploy45",
@@ -811,7 +811,7 @@
     "comments": 2,
     "shares": 2,
     "saves": 12,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "mejiii23",
@@ -855,16 +855,16 @@
    "budget": 6000,
    "shipped": false,
    "stats": {
-    "views": 48100,
+    "views": 49500,
     "likes": 30,
     "comments": 1,
     "shares": 7,
     "saves": 3,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "scott_chiratheep",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osDFlW7C5nNII2Lj2dQCieA4wuAee3aPaoDQHG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=nKClgvDNv6KZYqknTuIuRUNDnng%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osDFlW7C5nNII2Lj2dQCieA4wuAee3aPaoDQHG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=c%2FPQTazwvGVYXFovjKwJBjpL2pc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@scott_chiratheep/video/7712374966343257351?_r=1&_t=ZS-9BilFIDFdKx",
    "duration": 65,
    "uploaded": "2026-11-26T14:14+07:00"
@@ -891,11 +891,11 @@
     "comments": 5,
     "shares": 2,
     "saves": 2,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "jay.minine",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMBArGQkeDGoA3ADQ3fRFTD8mwLFG8fIgGEjeq~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=04WS6urlNTpWiqgfMBN%2FgtUcgT4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMBArGQkeDGoA3ADQ3fRFTD8mwLFG8fIgGEjeq~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=TG1p1J%2F6hifx5IGvuYDq5b45y0Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@jay.minine/video/7709041400108682503?_r=1&_t=ZS-9BTlgZ7TxOa",
    "duration": 51,
    "uploaded": "2026-11-17T18:00+07:00"
@@ -922,11 +922,11 @@
     "comments": 9,
     "shares": 12,
     "saves": 21,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "fai3311",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oM0EefCA6gNRD5gIBLvEAOBUIBAFIkQnrGMOiI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=3g%2F4Ot7HsAHxCIuPnmhnUjMPoMk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oM0EefCA6gNRD5gIBLvEAOBUIBAFIkQnrGMOiI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=RVLytdF3qD1dE9IzXtZCy9DKxkw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@fai3311/video/7710201290055241012?_r=1&_t=ZS-9BYo2tKG1FF",
    "duration": 40,
    "uploaded": "2026-11-20T17:38+07:00"
@@ -948,16 +948,16 @@
    "budget": 6000,
    "shipped": false,
    "stats": {
-    "views": 572600,
+    "views": 572700,
     "likes": 331,
     "comments": 1,
     "shares": 6,
     "saves": 19,
-    "updated": "2026-12-05T20:14+07:00",
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "nongphatcha46",
-   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osLWbeqWAAbSDhXKIZHEgjRCorAegfxyIoQAgG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=x9JChQw%2BchaO%2B%2FGwd7vTy51NzkY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osLWbeqWAAbSDhXKIZHEgjRCorAegfxyIoQAgG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=m2AmWsWEOAuEDyArr%2FDUq5XxOxc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@nongphatcha46/video/7710200859002440967",
    "duration": 34,
    "uploaded": "2026-11-20T19:00+07:00"
@@ -997,16 +997,16 @@
    "budget": 4000,
    "shipped": false,
    "stats": {
-    "views": 51400,
-    "likes": 38,
+    "views": 53400,
+    "likes": 40,
     "comments": 0,
     "shares": 8,
-    "saves": 5,
-    "updated": "2026-12-05T20:14+07:00",
+    "saves": 4,
+    "updated": "2026-12-05T20:44+07:00",
     "method": "yt-dlp"
    },
    "author": "basbbxx99",
-   "thumbnail": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owNS2rM1EeiUAFlQLBcQFgBmNmZCBaD8EQ4fRh~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=caZgtEktsLoi%2F%2B7SyZ3WoM8twSA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+   "thumbnail": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owNS2rM1EeiUAFlQLBcQFgBmNmZCBaD8EQ4fRh~tplv-tiktokx-origin.image?dr=9636&x-expires=1796648400&x-signature=zk3BqVZHgH%2BWnFBDcQlWlJKiPCc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
    "video_url": "https://www.tiktok.com/@basbbxx99/video/7712781313887030580?_r=1&_t=ZS-9Bkci8OhfHN",
    "duration": 34,
    "uploaded": "2026-11-27T16:30+07:00"
