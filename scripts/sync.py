@@ -63,6 +63,90 @@ def http_get(url, timeout=40):
         return r.read().decode("utf-8", errors="replace")
 
 
+def http_get_bytes(url, timeout=60):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, context=ssl.create_default_context(), timeout=timeout) as r:
+        return r.read()
+
+
+def export_xlsx_as_csv(sheet_name):
+    """The team stores post links as hyperlinks behind the text "Link Post"; CSV exports drop
+    them, but the .xlsx export keeps them. Return that tab as CSV text with links resolved."""
+    data = http_get_bytes(f"https://docs.google.com/spreadsheets/d/{SHEET_ID}/export?format=xlsx")
+    buf = io.StringIO()
+    csv.writer(buf).writerows(xlsx_rows(data, sheet_name))
+    return buf.getvalue()
+
+
+def xlsx_rows(data, sheet_name):
+    """Rows of one sheet from raw .xlsx bytes, stdlib only. A cell that carries a
+    hyperlink (or a =HYPERLINK() formula) returns the link URL instead of its text."""
+    import io, re, zipfile, posixpath
+    import xml.etree.ElementTree as ET
+    ns = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
+          "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+          "pr": "http://schemas.openxmlformats.org/package/2006/relationships"}
+    RID = "{%s}id" % ns["r"]
+    z = zipfile.ZipFile(io.BytesIO(data))
+
+    def rels(path):
+        d, b = posixpath.split(path)
+        p = posixpath.join(d, "_rels", b + ".rels")
+        if p not in z.namelist():
+            return {}
+        return {e.get("Id"): e for e in ET.fromstring(z.read(p)).findall("pr:Relationship", ns)}
+
+    wb = ET.fromstring(z.read("xl/workbook.xml"))
+    rid = next((s.get(RID) for s in wb.find("m:sheets", ns) if s.get("name") == sheet_name), None)
+    if not rid:
+        raise KeyError(f"sheet {sheet_name!r} not found")
+    sheet_path = posixpath.normpath(posixpath.join("xl", rels("xl/workbook.xml")[rid].get("Target")))
+    shared = []
+    if "xl/sharedStrings.xml" in z.namelist():
+        for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall("m:si", ns):
+            shared.append("".join(t.text or "" for t in si.iter("{%s}t" % ns["m"])))
+    root = ET.fromstring(z.read(sheet_path))
+    srels = rels(sheet_path)
+    links = {}
+    for h in root.iter("{%s}hyperlink" % ns["m"]):
+        rel = srels.get(h.get(RID))
+        if rel is not None and rel.get("TargetMode") == "External":
+            for ref in h.get("ref", "").split():
+                links[ref.split(":")[0]] = rel.get("Target")
+
+    def col_idx(ref):
+        n = 0
+        for ch in re.match(r"[A-Z]+", ref).group(0):
+            n = n * 26 + ord(ch) - 64
+        return n - 1
+
+    rows = []
+    for row in root.iter("{%s}row" % ns["m"]):
+        vals = {}
+        for c in row.findall("m:c", ns):
+            ref, t = c.get("r"), c.get("t")
+            v, f = c.find("m:v", ns), c.find("m:f", ns)
+            if t == "s" and v is not None:
+                text = shared[int(v.text)]
+            elif t == "inlineStr":
+                text = "".join(x.text or "" for x in c.iter("{%s}t" % ns["m"]))
+            else:
+                text = v.text if v is not None and v.text else ""
+            if ref in links:
+                text = links[ref]
+            elif f is not None and f.text and "HYPERLINK" in f.text.upper():
+                m = re.search(r'HYPERLINK\(\s*"([^"]+)"', f.text, re.I)
+                if m:
+                    text = m.group(1)
+            vals[col_idx(ref)] = text
+        if vals:
+            r = [""] * (max(vals) + 1)
+            for i, x in vals.items():
+                r[i] = x
+            rows.append(r)
+    return rows
+
+
 def gviz_csv(sheet, query=None):
     params = {"tqx": "out:csv", "sheet": sheet}
     if query:
@@ -359,6 +443,7 @@ def main():
     # so inserting/moving columns in the sheet can't break the dashboard.
     working = []
     sources = [("file", lambda: open(args.wt, encoding="utf-8").read())] if args.wt else [
+        ("xlsx", lambda: export_xlsx_as_csv(WORKING_SHEET)),
         ("export", lambda: export_csv(WORKING_GID)),
         ("gviz", lambda: gviz_csv(WORKING_SHEET)),
     ]
