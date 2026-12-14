@@ -48,6 +48,8 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 # Videos that can't be scraped (age-gated / login wall). Used only when every
 # scrape method returns 0. Format: 'handle': {'views':..,'likes':..,'comments':..,'shares':..,'saves':..}
 MANUAL_OVERRIDES = {
+    # Spark Ads clip — TikTok serves it as an ad page the scraper cannot read. Checked 14 Dec 2026 11:10.
+    "gam.gi": {"views": 641900, "likes": 1222, "comments": 7, "shares": 29, "saves": 50},
 }
 
 
