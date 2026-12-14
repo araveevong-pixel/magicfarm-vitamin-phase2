@@ -132,7 +132,7 @@ def xlsx_rows(data, sheet_name):
                 text = "".join(x.text or "" for x in c.iter("{%s}t" % ns["m"]))
             else:
                 text = v.text if v is not None and v.text else ""
-            if ref in links:
+            if ref in links and "tiktok.com" in links[ref]:
                 text = links[ref]
             elif f is not None and f.text and "HYPERLINK" in f.text.upper():
                 m = re.search(r'HYPERLINK\(\s*"([^"]+)"', f.text, re.I)
